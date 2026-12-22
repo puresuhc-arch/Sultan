@@ -1,0 +1,13 @@
+3D model credits (CC BY 4.0: http://creativecommons.org/licenses/by/4.0/)
+Models were modified: brand logos removed, steering wheel / gear lever added or separated.
+
+kaber_controls.glb - "2013 Chevrolet Caprice Police" by Ddiaz Design
+https://sketchfab.com/3d-models/2013-chevrolet-caprice-police-52757b210548435ca377e850930d0638
+
+camry_controls.glb - "2006 Toyota Camry 24 G Limited" by tonielpro520
+https://sketchfab.com/3d-models/2006-toyota-camry-24-g-limited-3cf0bc6c19d14080a2cfdb80bc3efc57
+(steering wheel and dashboard also mirrored to left-hand drive)
+
+ford_controls.glb - "ford crown victoria [FREE]" by L95XP
+https://sketchfab.com/3d-models/ford-crown-victoria-free-b1615ed43a5443a2876c8020a734cf6e
+(simple dashboard added)
