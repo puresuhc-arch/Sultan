@@ -20,3 +20,5 @@ https://sketchfab.com/3d-models/1978-gmc-sierra-454-73615f76b61f4d6d82ec0abc3103
 (logos, third-party brand artwork and photos also painted over)
 
 maps/ - original road maps made for this game.
+
+*_v2.glb files: same models and authors as the matching *_controls.glb, with clear windows and an added gauge cluster.
