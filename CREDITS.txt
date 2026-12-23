@@ -11,3 +11,12 @@ https://sketchfab.com/3d-models/2006-toyota-camry-24-g-limited-3cf0bc6c19d14080a
 ford_controls.glb - "ford crown victoria [FREE]" by L95XP
 https://sketchfab.com/3d-models/ford-crown-victoria-free-b1615ed43a5443a2876c8020a734cf6e
 (simple dashboard added)
+
+nissan_ddsen_controls.glb - "2014 Nissan Ddsen" by zairiq-zairiq-123-pixar-cars-bfdi
+https://sketchfab.com/3d-models/2014-nissan-ddsen-82da6fbba9034b6fa70abb2a7e4750e2
+
+gmc_jims_controls.glb - "1978 Gmc Sierra 454" by zairiq-zairiq-123-pixar-cars-bfdi
+https://sketchfab.com/3d-models/1978-gmc-sierra-454-73615f76b61f4d6d82ec0abc3103042c
+(logos, third-party brand artwork and photos also painted over)
+
+maps/ - original road maps made for this game.
