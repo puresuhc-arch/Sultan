@@ -1,0 +1,332 @@
+{
+ "units": "meters",
+ "driverEyeOrigin": "x: model center, y: model bottom, z: model center (after scaling to lengthMeters)",
+ "cars": {
+  "kaber": {
+   "name": "الكابرs",
+   "model": "kaber_v3.glb",
+   "lengthMeters": 5.2,
+   "driverEye": [
+    0.394,
+    1.227,
+    -0.004
+   ],
+   "speedMax": 240,
+   "rpmMax": 7000,
+   "redline": 5800,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/kaber_idle.wav",
+    "rev": "sounds/kaber_rev.wav",
+    "horn": "sounds/kaber_horn.wav"
+   }
+  },
+  "camry": {
+   "name": "الكمورة",
+   "model": "camry_v3.glb",
+   "lengthMeters": 4.8,
+   "driverEye": [
+    0.377,
+    1.166,
+    0.09
+   ],
+   "speedMax": 220,
+   "rpmMax": 8000,
+   "redline": 6500,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/camry_idle.wav",
+    "rev": "sounds/camry_rev.wav",
+    "horn": "sounds/camry_horn.wav"
+   }
+  },
+  "ford": {
+   "name": "البوليسي",
+   "model": "ford_v3.glb",
+   "lengthMeters": 5.35,
+   "driverEye": [
+    0.399,
+    1.191,
+    0.007
+   ],
+   "speedMax": 200,
+   "rpmMax": 6000,
+   "redline": 5000,
+   "needleStartDeg": 125,
+   "needleSweepDeg": 250,
+   "sounds": {
+    "idle": "sounds/ford_idle.wav",
+    "rev": "sounds/ford_rev.wav",
+    "horn": "sounds/ford_horn.wav"
+   }
+  },
+  "gmc": {
+   "name": "الجمس",
+   "model": "gmc_jims_v3.glb",
+   "lengthMeters": 5.4,
+   "driverEye": [
+    0.591,
+    1.489,
+    0.152
+   ],
+   "speedMax": 180,
+   "rpmMax": 6000,
+   "redline": 4500,
+   "needleStartDeg": 120,
+   "needleSweepDeg": 240,
+   "sounds": {
+    "idle": "sounds/gmc_idle.wav",
+    "rev": "sounds/gmc_rev.wav",
+    "horn": "sounds/gmc_horn.wav"
+   }
+  },
+  "nissan": {
+   "name": "الددو",
+   "model": "nissan_ddsen_v3.glb",
+   "lengthMeters": 5.2,
+   "driverEye": [
+    0.457,
+    1.282,
+    0.039
+   ],
+   "speedMax": 180,
+   "rpmMax": 7000,
+   "redline": 5500,
+   "needleStartDeg": 130,
+   "needleSweepDeg": 260,
+   "sounds": {
+    "idle": "sounds/nissan_idle.wav",
+    "rev": "sounds/nissan_rev.wav",
+    "horn": "sounds/nissan_horn.wav"
+   }
+  },
+  "merc": {
+   "name": "العمدة",
+   "model": "merc_v3.glb",
+   "lengthMeters": 5.38,
+   "driverEye": [
+    0.38,
+    1.146,
+    -0.156
+   ],
+   "speedMax": 200,
+   "rpmMax": 6000,
+   "redline": 5000,
+   "needleStartDeg": 125,
+   "needleSweepDeg": 250,
+   "sounds": {
+    "idle": "sounds/merc_idle.wav",
+    "rev": "sounds/merc_rev.wav",
+    "horn": "sounds/merc_horn.wav"
+   }
+  },
+  "compact": {
+   "name": "الصغيرة",
+   "model": "compact_v3.glb",
+   "lengthMeters": 3.26,
+   "driverEye": [
+    0.362,
+    1.07,
+    -0.105
+   ],
+   "speedMax": 180,
+   "rpmMax": 7000,
+   "redline": 6200,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/compact_idle.wav",
+    "rev": "sounds/compact_rev.wav",
+    "horn": "sounds/compact_horn.wav"
+   }
+  },
+  "coupe": {
+   "name": "الكوبيه",
+   "model": "coupe_v3.glb",
+   "lengthMeters": 4.24,
+   "driverEye": [
+    0.38,
+    1.043,
+    -0.363
+   ],
+   "speedMax": 260,
+   "rpmMax": 9000,
+   "redline": 7200,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/coupe_idle.wav",
+    "rev": "sounds/coupe_rev.wav",
+    "horn": "sounds/coupe_horn.wav"
+   }
+  },
+  "hatchback": {
+   "name": "الهاتشباك",
+   "model": "hatchback_v3.glb",
+   "lengthMeters": 3.96,
+   "driverEye": [
+    0.381,
+    1.141,
+    -0.069
+   ],
+   "speedMax": 240,
+   "rpmMax": 8000,
+   "redline": 6800,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/hatchback_idle.wav",
+    "rev": "sounds/hatchback_rev.wav",
+    "horn": "sounds/hatchback_horn.wav"
+   }
+  },
+  "minivan": {
+   "name": "العائلية",
+   "model": "minivan_v3.glb",
+   "lengthMeters": 4.61,
+   "driverEye": [
+    0.38,
+    1.339,
+    0.424
+   ],
+   "speedMax": 200,
+   "rpmMax": 7000,
+   "redline": 6000,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/minivan_idle.wav",
+    "rev": "sounds/minivan_rev.wav",
+    "horn": "sounds/minivan_horn.wav"
+   }
+  },
+  "offroad": {
+   "name": "الطعوس",
+   "model": "offroad_v3.glb",
+   "lengthMeters": 3.94,
+   "driverEye": [
+    0.38,
+    1.346,
+    -0.62
+   ],
+   "speedMax": 160,
+   "rpmMax": 6000,
+   "redline": 4800,
+   "needleStartDeg": 125,
+   "needleSweepDeg": 250,
+   "sounds": {
+    "idle": "sounds/offroad_idle.wav",
+    "rev": "sounds/offroad_rev.wav",
+    "horn": "sounds/offroad_horn.wav"
+   }
+  },
+  "pickup": {
+   "name": "الونيت",
+   "model": "pickup_v3.glb",
+   "lengthMeters": 5.18,
+   "driverEye": [
+    0.38,
+    1.425,
+    0.251
+   ],
+   "speedMax": 200,
+   "rpmMax": 6000,
+   "redline": 4800,
+   "needleStartDeg": 130,
+   "needleSweepDeg": 260,
+   "sounds": {
+    "idle": "sounds/pickup_idle.wav",
+    "rev": "sounds/pickup_rev.wav",
+    "horn": "sounds/pickup_horn.wav"
+   }
+  },
+  "sedan": {
+   "name": "السيدان",
+   "model": "sedan_v3.glb",
+   "lengthMeters": 4.36,
+   "driverEye": [
+    0.38,
+    1.114,
+    -0.104
+   ],
+   "speedMax": 220,
+   "rpmMax": 8000,
+   "redline": 6300,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/sedan_idle.wav",
+    "rev": "sounds/sedan_rev.wav",
+    "horn": "sounds/sedan_horn.wav"
+   }
+  },
+  "sport": {
+   "name": "الصاروخ",
+   "model": "sport_v3.glb",
+   "lengthMeters": 3.91,
+   "driverEye": [
+    0.38,
+    0.842,
+    -0.078
+   ],
+   "speedMax": 340,
+   "rpmMax": 10000,
+   "redline": 8500,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/sport_idle.wav",
+    "rev": "sounds/sport_rev.wav",
+    "horn": "sounds/sport_horn.wav"
+   }
+  },
+  "suv": {
+   "name": "الرباعي",
+   "model": "suv_v3.glb",
+   "lengthMeters": 4.61,
+   "driverEye": [
+    0.38,
+    1.425,
+    -0.033
+   ],
+   "speedMax": 220,
+   "rpmMax": 7000,
+   "redline": 5800,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/suv_idle.wav",
+    "rev": "sounds/suv_rev.wav",
+    "horn": "sounds/suv_horn.wav"
+   }
+  },
+  "wagon": {
+   "name": "الستيشن",
+   "model": "wagon_v3.glb",
+   "lengthMeters": 4.38,
+   "driverEye": [
+    0.38,
+    1.112,
+    -0.097
+   ],
+   "speedMax": 240,
+   "rpmMax": 7000,
+   "redline": 6000,
+   "needleStartDeg": 135,
+   "needleSweepDeg": 270,
+   "sounds": {
+    "idle": "sounds/wagon_idle.wav",
+    "rev": "sounds/wagon_rev.wav",
+    "horn": "sounds/wagon_horn.wav"
+   }
+  }
+ },
+ "commonSounds": {
+  "tire_drift": "sounds/tire_drift.wav",
+  "brake": "sounds/brake.wav",
+  "crash": "sounds/crash.wav",
+  "police_siren": "sounds/police_siren.wav"
+ }
+}

@@ -22,3 +22,15 @@ https://sketchfab.com/3d-models/1978-gmc-sierra-454-73615f76b61f4d6d82ec0abc3103
 maps/ - original road maps made for this game.
 
 *_v2.glb files: same models and authors as the matching *_controls.glb, with clear windows and an added gauge cluster.
+
+merc_v3.glb - "mercury grand marquis (free)" by L95XPQ (CC BY 4.0)
+https://sketchfab.com/3d-models/mercury-grand-marquis-free-0f9e6281fd6b4c7a8c5c9de957ccf5a5
+(badges and plate text removed, clear windows, steering wheel separated, gear lever and gauges added)
+
+compact/coupe/hatchback/minivan/offroad/pickup/sedan/sport/suv/wagon _v3.glb
+from "Generic passenger car pack" by Comrade1280 (CC BY 4.0)
+https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5
+(split into separate cars, inner surfaces removed, simple cabin, steering wheel, gear lever and gauges added)
+
+*_v3.glb of the first five cars: same models and authors as above, with a new gauge cluster per car.
+sounds/ - synthesized from scratch for this game.
